@@ -1,0 +1,45 @@
+# Mac
+
+* 参考: https://www.d-wood.com/blog/2017/02/23_8835.html
+
+```
+$ brew install mysql
+```
+
+start mysql
+
+```
+$ mysqld
+```
+
+connect
+
+```
+$ mysql -u root
+```
+
+create user
+
+```
+-- create
+CREATE USER 'lux'@'localhost' IDENTIFIED WITH mysql_native_password BY 'linalspark';
+
+-- check
+select User,Host from mysql.user;
+
+-- change privilege
+GRANT ALL PRIVILEGES ON demacia.* TO 'lux'@'localhost';
+```
+
+create database
+
+```
+create database demacia;
+```
+
+check
+
+```
+mysql -u lux -p
+use demacia
+```
