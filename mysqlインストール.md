@@ -22,7 +22,7 @@ create user
 
 ```
 -- create
-CREATE USER 'lux'@'localhost' IDENTIFIED WITH mysql_native_password BY 'linalspark';
+CREATE USER 'lux'@'localhost' IDENTIFIED WITH mysql_native_password BY 'finalspark';
 
 -- check
 select User,Host from mysql.user;
@@ -43,3 +43,17 @@ check
 mysql -u lux -p
 use demacia
 ```
+
+to change password
+
+```
+SET PASSWORD FOR 'lux'@'localhost' = PASSWORD('finalspark');
+```
+
+for mysql 8
+
+```
+ALTER USER 'lux'@'localhost' IDENTIFIED BY 'finalspark';
+```
+
+* https://dev.mysql.com/doc/refman/5.7/en/resetting-permissions.html
