@@ -12,6 +12,8 @@ start mysql
 $ mysqld
 ```
 
+# Common
+
 connect
 
 ```
@@ -57,3 +59,7 @@ ALTER USER 'lux'@'localhost' IDENTIFIED BY 'finalspark';
 ```
 
 * https://dev.mysql.com/doc/refman/5.7/en/resetting-permissions.html
+
+# Rails
+
+* https://qiita.com/itkrt2y/items/4ea5bfe90ca65e4a9ebd
