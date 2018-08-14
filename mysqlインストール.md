@@ -34,6 +34,7 @@ select User,Host from mysql.user;
 
 -- change privilege
 GRANT ALL PRIVILEGES ON demacia.* TO 'lux'@'localhost';
+GRANT ALL PRIVILEGES ON noxus.* TO 'lux'@'localhost';
 ```
 
 create database
@@ -62,6 +63,12 @@ ALTER USER 'lux'@'localhost' IDENTIFIED BY 'finalspark';
 ```
 
 * https://dev.mysql.com/doc/refman/5.7/en/resetting-permissions.html
+
+check
+
+```
+bundle exec rake db:create
+```
 
 # Rails
 
