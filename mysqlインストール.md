@@ -9,8 +9,11 @@ $ brew install mysql
 start mysql
 
 ```
-$ mysqld
+$ mysql.server start
 ```
+
+change mysql root password (e.g. when forgot mysql password)
+
 
 # Common
 
