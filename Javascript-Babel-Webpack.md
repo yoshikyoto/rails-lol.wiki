@@ -1,3 +1,12 @@
+# node
+
+```
+npm install -g n
+n latest
+node -v
+```
+
+
 # Babel
 
 JSXとかES2015をトランスパイルするやつ
@@ -32,3 +41,12 @@ yarn add --dev webpack webpack-cli babel-loader babel-core
 ```
 yarn build:dev
 ```
+
+# ESLint
+
+```
+yarn add --dev eslint eslint-config-airbnb eslint-plugin-import eslint-plugin-jsx-a11y eslint-plugin-react babel-eslint eslint-loader
+```
+
+* `.eslitrc`にeslitの設定を追加
+* webpack.config.js に追加でビルド時にeslintが走る
