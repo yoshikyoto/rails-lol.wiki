@@ -50,3 +50,31 @@ yarn add --dev eslint eslint-config-airbnb eslint-plugin-import eslint-plugin-js
 
 * `.eslitrc`にeslitの設定を追加
 * webpack.config.js に追加でビルド時にeslintが走る
+
+# pretitter
+
+導入していない
+
+# Flow
+
+```
+yarn add --dev flow-bin babel-preset-flow eslint-plugin-flowtype
+```
+
+* `.babelrc` の presets に flow を追加
+* `.eslintrc` の plugins に flowtype 追加
+* `.flowconfig` を追加
+* `package.json` に flow コマンド追加
+
+```
+yarn flow
+```
+
+# React
+
+```
+yarn add react react-dom
+yarn add --dev babel-preset-react
+```
+
+* `.babelrc` の presets に react 追加
